@@ -1,0 +1,130 @@
+2026-12-11 19:59:20.240 +05:30 [INF] Now listening on: https://localhost:7144
+2026-12-11 19:59:20.292 +05:30 [INF] Now listening on: http://localhost:5029
+2026-12-11 19:59:20.429 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 19:59:20.431 +05:30 [INF] Hosting environment: Development
+2026-12-11 19:59:20.433 +05:30 [INF] Content root path: D:\hcl hackathon\StudentApi
+2026-12-11 19:59:26.476 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 19:59:26.697 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 225.1159ms
+2026-12-11 19:59:26.717 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 19:59:28.852 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 19:59:28.865 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 13.1172ms
+2026-12-11 19:59:28.872 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 19:59:31.744 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 19:59:31.762 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 17.7676ms
+2026-12-11 19:59:31.767 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 19:59:32.942 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 19:59:32.956 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 14.0742ms
+2026-12-11 19:59:32.962 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 20:00:48.211 +05:30 [INF] Now listening on: https://localhost:7144
+2026-12-11 20:00:48.263 +05:30 [INF] Now listening on: http://localhost:5029
+2026-12-11 20:00:48.457 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 20:00:48.458 +05:30 [INF] Hosting environment: Development
+2026-12-11 20:00:48.459 +05:30 [INF] Content root path: D:\hcl hackathon\StudentApi
+2026-12-11 20:02:39.350 +05:30 [INF] Now listening on: https://localhost:7144
+2026-12-11 20:02:39.388 +05:30 [INF] Now listening on: http://localhost:5029
+2026-12-11 20:02:39.504 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 20:02:39.506 +05:30 [INF] Hosting environment: Development
+2026-12-11 20:02:39.507 +05:30 [INF] Content root path: D:\hcl hackathon\StudentApi
+2026-12-11 20:13:09.588 +05:30 [INF] Now listening on: https://localhost:7144
+2026-12-11 20:13:09.629 +05:30 [INF] Now listening on: http://localhost:5029
+2026-12-11 20:13:09.750 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 20:13:09.751 +05:30 [INF] Hosting environment: Development
+2026-12-11 20:13:09.753 +05:30 [INF] Content root path: D:\hcl hackathon\StudentApi
+2026-12-11 20:14:45.408 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 20:14:45.634 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 231.2661ms
+2026-12-11 20:14:45.651 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 20:14:47.999 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/ - null null
+2026-12-11 20:14:48.026 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/ - 404 null null 26.9014ms
+2026-12-11 20:14:48.032 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/, Response status code: 404
+2026-12-11 20:16:07.361 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/1 - null null
+2026-12-11 20:16:07.400 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:16:07.472 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudent(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:16:07.493 +05:30 [INF] Student with ID 1 retrieved successfully
+2026-12-11 20:16:07.504 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentApi.Models.Student'.
+2026-12-11 20:16:07.538 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudent (StudentApi) in 54.9463ms
+2026-12-11 20:16:07.540 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:16:07.542 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/1 - 200 null application/json; charset=utf-8 181.3794ms
+2026-12-11 20:16:07.585 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/favicon.ico - null null
+2026-12-11 20:16:07.592 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/favicon.ico - 404 0 null 7.1864ms
+2026-12-11 20:16:07.601 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7144/favicon.ico, Response status code: 404
+2026-12-11 20:16:33.696 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/10 - null null
+2026-12-11 20:16:33.720 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:16:33.723 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudent(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:16:33.732 +05:30 [WRN] Student with ID 10 was not found
+2026-12-11 20:16:33.736 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-11 20:16:33.742 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudent (StudentApi) in 15.7791ms
+2026-12-11 20:16:33.756 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:16:33.759 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/10 - 404 null text/plain; charset=utf-8 62.9193ms
+2026-12-11 20:17:49.389 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/error-demo - null null
+2026-12-11 20:17:49.403 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi)'
+2026-12-11 20:17:49.435 +05:30 [INF] Route matched with {action = "ErrorDemo", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ErrorDemo() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:17:49.440 +05:30 [ERR] Unexpected error occurred in ErrorDemo
+System.InvalidOperationException: Simulated unexpected error
+   at StudentApi.Controllers.StudentsController.ErrorDemo() in D:\hcl hackathon\StudentApi\Controllers\StudentsController.cs:line 63
+2026-12-11 20:17:49.477 +05:30 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-11 20:17:49.479 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi) in 41.6869ms
+2026-12-11 20:17:49.481 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi)'
+2026-12-11 20:17:49.482 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/error-demo - 500 null text/plain; charset=utf-8 92.6486ms
+2026-12-11 20:38:32.077 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/1 - null null
+2026-12-11 20:38:32.096 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:38:32.098 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudent(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:38:32.103 +05:30 [INF] Student with ID 1 retrieved successfully
+2026-12-11 20:38:32.105 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentApi.Models.Student'.
+2026-12-11 20:38:32.107 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudent (StudentApi) in 6.7891ms
+2026-12-11 20:38:32.110 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:38:32.112 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/1 - 200 null application/json; charset=utf-8 35.1746ms
+2026-12-11 20:38:58.788 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/10 - null null
+2026-12-11 20:38:58.795 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:38:58.798 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudent(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:38:58.802 +05:30 [WRN] Student with ID 10 was not found
+2026-12-11 20:38:58.807 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-11 20:38:58.811 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudent (StudentApi) in 9.3277ms
+2026-12-11 20:38:58.813 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:38:58.814 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/10 - 404 null text/plain; charset=utf-8 26.115ms
+2026-12-11 20:39:16.043 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/error-demo - null null
+2026-12-11 20:39:16.052 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi)'
+2026-12-11 20:39:16.054 +05:30 [INF] Route matched with {action = "ErrorDemo", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ErrorDemo() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:39:16.057 +05:30 [ERR] Unexpected error occurred in ErrorDemo
+System.InvalidOperationException: Simulated unexpected error
+   at StudentApi.Controllers.StudentsController.ErrorDemo() in D:\hcl hackathon\StudentApi\Controllers\StudentsController.cs:line 63
+2026-12-11 20:39:16.069 +05:30 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-11 20:39:16.072 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi) in 14.7244ms
+2026-12-11 20:39:16.074 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.ErrorDemo (StudentApi)'
+2026-12-11 20:39:16.076 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/error-demo - 500 null text/plain; charset=utf-8 33.3607ms
+2026-12-11 20:43:27.944 +05:30 [INF] Now listening on: https://localhost:7144
+2026-12-11 20:43:27.986 +05:30 [INF] Now listening on: http://localhost:5029
+2026-12-11 20:43:28.112 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 20:43:28.113 +05:30 [INF] Hosting environment: Development
+2026-12-11 20:43:28.114 +05:30 [INF] Content root path: D:\hcl hackathon\StudentApi
+2026-12-11 20:44:54.267 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students - null null
+2026-12-11 20:44:54.408 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:44:54.442 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[StudentApi.Models.Student]] GetAllStudents() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:44:54.446 +05:30 [INF] All students retrieved successfully
+2026-12-11 20:44:54.457 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[StudentApi.Models.Student, StudentApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-11 20:44:54.488 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi) in 39.0409ms
+2026-12-11 20:44:54.495 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:44:54.508 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students - 200 null application/json; charset=utf-8 245.297ms
+2026-12-11 20:45:24.765 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students - null null
+2026-12-11 20:45:24.788 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:45:24.791 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[StudentApi.Models.Student]] GetAllStudents() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:45:24.793 +05:30 [INF] All students retrieved successfully
+2026-12-11 20:45:24.795 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[StudentApi.Models.Student, StudentApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-11 20:45:24.797 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi) in 4.9897ms
+2026-12-11 20:45:24.799 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:45:24.801 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students - 200 null application/json; charset=utf-8 36.2762ms
+2026-12-11 20:46:22.434 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students - null null
+2026-12-11 20:46:22.453 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:46:22.457 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[StudentApi.Models.Student]] GetAllStudents() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:46:22.461 +05:30 [INF] All students retrieved successfully
+2026-12-11 20:46:22.464 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[StudentApi.Models.Student, StudentApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-11 20:46:22.466 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi) in 4.8613ms
+2026-12-11 20:46:22.469 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetAllStudents (StudentApi)'
+2026-12-11 20:46:22.474 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students - 200 null application/json; charset=utf-8 38.7896ms
+2026-12-11 20:47:12.777 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7144/api/students/1 - null null
+2026-12-11 20:47:12.795 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:47:12.813 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[StudentApi.Models.Student] GetStudent(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-11 20:47:12.828 +05:30 [INF] Student with ID 1 retrieved successfully
+2026-12-11 20:47:12.830 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentApi.Models.Student'.
+2026-12-11 20:47:12.831 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudent (StudentApi) in 16.1644ms
+2026-12-11 20:47:12.832 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudent (StudentApi)'
+2026-12-11 20:47:12.834 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7144/api/students/1 - 200 null application/json; charset=utf-8 56.571ms
